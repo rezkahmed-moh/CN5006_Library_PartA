@@ -7,10 +7,7 @@ font-family: system-ui, sans-serif;
     padding: 1rem;
 }
 
-/* οι πινακες κάνουν scroll οριζοντια σε μικρες οθόνες */
-.table-container {
-overflow-x: auto;
-}
+
 
 .button {
     margin: 0.2rem 0;
@@ -43,21 +40,6 @@ font-weight: 600;
     margin-top: 1.5rem;
 }
 
-/* Πίνακες */
-.table {
-    border-radius: 8px;
-overflow: hidden;
-    box-shadow: 0 2px 8px rgba(29, 53, 87, 0.15);
-}
-
-.table thead th {
-background-color: var(--navy);
-    color: white;
-}
-
-.table.is-striped tbody tr:nth-child(even) {
-    background-color: #efe8d6;
-}
 
 /* Κουμπια */
 .button.is-warning {
@@ -97,7 +79,4 @@ border-top: 4px solid var(--gold);
     padding: 3rem 1.5rem;
     }
 
-.table {
-        font-size: 1rem;
-    }
 }

@@ -59,14 +59,7 @@ CREATE TABLE `loans` (
   `return_date` date DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
---
--- Άδειασμα δεδομένων του πίνακα `loans`
---
 
-INSERT INTO `loans` (`id`, `user_id`, `book_id`, `loan_date`, `due_date`, `return_date`) VALUES
-(1, 3, 1, '2026-12-04', '2026-12-18', '2026-12-04'),
-(2, 3, 2, '2026-12-04', '2026-12-18', '2026-12-04'),
-(3, 3, 2, '2026-12-04', '2026-12-18', NULL);
 
 -- --------------------------------------------------------
 
@@ -83,23 +76,6 @@ CREATE TABLE `reservations` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
--- Άδειασμα δεδομένων του πίνακα `reservations`
---
-
-INSERT INTO `reservations` (`id`, `user_id`, `book_id`, `status`, `reserved_at`) VALUES
-(1, 3, 2, 'cancelled', '2026-12-03 18:35:53'),
-(2, 3, 1, 'cancelled', '2026-12-03 18:35:59'),
-(3, 3, 3, 'cancelled', '2026-12-03 18:36:00'),
-(4, 3, 2, 'cancelled', '2026-12-03 19:02:49'),
-(5, 3, 1, 'cancelled', '2026-12-03 19:03:01'),
-(6, 3, 2, 'cancelled', '2026-12-03 19:03:06'),
-(7, 3, 1, 'cancelled', '2026-12-03 19:03:07'),
-(8, 3, 3, 'cancelled', '2026-12-03 19:03:08'),
-(9, 3, 2, 'cancelled', '2026-12-03 19:13:01'),
-(10, 3, 1, 'completed', '2026-12-04 06:21:36'),
-(11, 3, 2, 'cancelled', '2026-12-04 06:21:41'),
-(12, 3, 2, 'completed', '2026-12-04 06:21:47'),
-(13, 3, 2, 'completed', '2026-12-04 07:03:19');
 
 -- --------------------------------------------------------
 
